@@ -13,4 +13,4 @@ for (const dest of targets) {
 }
 
 console.log(entryLine);
-console.log(`Entry saved to ${targets.length} places (${entryLine.length} characters).`);
+console.log(`Saved the commit to ${targets.length} places, ${entryLine.length} characters long.`);
