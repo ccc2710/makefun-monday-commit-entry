@@ -1,15 +1,16 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
+// Monday morning, the commit message writes itself — almost.
 const entryLine =
   "fix: it works on my machine (and now, reluctantly, on yours too)";
 
 const targets = ["/output/entry.txt", "output/entry.txt"];
 
-for (const target of targets) {
-  const folder = target.slice(0, target.lastIndexOf("/")) || ".";
-  mkdirSync(folder, { recursive: true });
-  writeFileSync(target, entryLine + "\n", "utf8");
+for (const dest of targets) {
+  const dir = dest.slice(0, dest.lastIndexOf("/")) || ".";
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(dest, entryLine + "\n", "utf8");
 }
 
 console.log(entryLine);
-console.log(`Wrote the entry to ${targets.length} places.`);
+console.log(`Entry saved to ${targets.length} places (${entryLine.length} characters).`);
