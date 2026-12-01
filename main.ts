@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Monday morning, the commit message writes itself — almost.
+// The commit message that works on my machine — and now yours too.
 const entryLine =
   "fix: it works on my machine (and now, reluctantly, on yours too)";
 
